@@ -4,10 +4,10 @@ title: FAQs for Jetson Usage
 image: https://files.seeedstudio.com/wiki/wiki-platform/S-tempor.png
 slug: /Jetson_FAQ
 last_update:
-  date: 07/15/2026
-  author: Seraphina
+  date: 12/30/2026
+  author: darklee
 createdAt: '2025-04-11'
-updatedAt: '2026-12-08'
+updatedAt: '2026-12-30'
 url: https://wiki.seeedstudio.com/Jetson_FAQ/
 ---
 
@@ -143,6 +143,10 @@ For details, please click [here](/jetpack5_uefi_boot_failure_fix)
 #### Q26: Where can I find recent source changes to Seeed's Jetson BSP?
 
 See the [Seeed Jetson BSP Changelog](/seeed_jetson_bsp_changelog) for recent changes, affected boards, L4T versions, and commit references. Filter by time period and browse 10 entries per page.
+
+#### Q27: How do I fix a power-on issue on reComputer Classic J401 or reServer Industrial J401?
+
+Update the RP2040 microcontroller to firmware v1.6. Follow the instructions for your model for the jumper positions and USB connection order. [RP2040 power-on repair guide](/jetson_rp2040_power_on_fix/)
 
 ## Tech support
 
